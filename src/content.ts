@@ -4,7 +4,7 @@ import { defineSettings } from "./lib/settings";
 import { defineStatuses } from "./lib/status";
 
 export const content = {
-  title: "BAZE 템플릿",
+  title: "학급 골든벨",
   owner: {
     title: "가게 관리",
     members: ["정은재", "한도윤"],
